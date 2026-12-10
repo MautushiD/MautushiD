@@ -20,16 +20,20 @@
 <section>
 <img align="left" alt="coding" width="255" src="https://user-images.githubusercontent.com/59734313/157189039-c09b3e38-9f42-42c0-ab54-14f1574190a7.gif"/>
 <br>
+#### Hi there! 👋 I'm Mautushi Das
+## Data Professional | Robotics & AI/ML | Research & Data Quality
+-🎓 Master's graduate from Virginia Tech (2024).
+-🔭 Currently working at Quality AI (formerly Qualitest), supporting Robotics, AR/VR, and AI/ML research and development.
+-💼 4+ years of hands-on experience in data collection, annotation, processing, validation, QA testing.
+-🤖 Experienced in robotic teleoperation, motion capture, dexterous manipulation, hand-object interaction, and human-subjects research.
+-💻 Skilled in Python, Computer Vision, Machine Learning, Deep Learning, Data Analysis, Linux, and Windows.
+-🛠️ Experienced with experimental setup, sensor calibration, hardware/software troubleshooting, and workflow optimization.
+-🌱 Passionate about emerging technologies, intelligent systems, and data-driven innovation.
+-📫 Reach me at: mautushid@vt.edu
 
-
- 
-#### Hi there :wave: This is Mautushi Das
-  - 🔭 I completed my Master's from Virginia Tech (July 2024).
-  - 🌱 I worked in The lab of Animal Data Sciences (ADS) .
-  - 💞️ My work was focused on Computer Vision, Data analysis , Machine Learning, and Deep Learning.
-  - Actively seeking for any full time job related to Data anlysis. ML, DL, CV or similer field. 
-  - 📫 How to reach me mautushid@vt.edu :woman_student:
   <div align="center">
+	  
+
 	
 <!-- [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hello+visitors+,+Welcome+to+my+profile.&size=35&height=70&width=800&font=Roboto)](https://git.io/typing-svg) -->
 
