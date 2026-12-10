@@ -23,7 +23,9 @@
 	
 ### Hi there! 👋 I'm Mautushi Das
 ##### Data Professional | Robotics & AI/ML | Research & Data Quality
+
 -🎓 Master's graduate from Virginia Tech (2024).
+
 -🔭 Currently working at Quality AI (formerly Qualitest), supporting Robotics, AR/VR, and AI/ML research and development.
 -💼 4+ years of hands-on experience in data collection, annotation, processing, validation, QA testing.
 -🤖 Experienced in robotic teleoperation, motion capture, dexterous manipulation, hand-object interaction, and human-subjects research.
