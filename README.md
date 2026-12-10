@@ -27,11 +27,17 @@
 -🎓 Master's graduate from Virginia Tech (2024).
 
 -🔭 Currently working at Quality AI (formerly Qualitest), supporting Robotics, AR/VR, and AI/ML research and development.
+
 -💼 4+ years of hands-on experience in data collection, annotation, processing, validation, QA testing.
+
 -🤖 Experienced in robotic teleoperation, motion capture, dexterous manipulation, hand-object interaction, and human-subjects research.
+
 -💻 Skilled in Python, Computer Vision, Machine Learning, Deep Learning, Data Analysis, Linux, and Windows.
+
 -🛠️ Experienced with experimental setup, sensor calibration, hardware/software troubleshooting, and workflow optimization.
+
 -🌱 Passionate about emerging technologies, intelligent systems, and data-driven innovation.
+
 -📫 Reach me at: mautushid@vt.edu
 
   <div align="center">
